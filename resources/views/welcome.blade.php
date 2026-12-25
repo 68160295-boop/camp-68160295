@@ -6,17 +6,12 @@
     <title>Document</title>
 </head>
 <body>
-    we edit on Github
-    <h1>My Profile</h1>
-    <p>Name: Theetouch Jakrapong</p>
-
-    <p>My Hobby</p>
-    <ul>
-        <li>Sleep</li>
-        <li>Play Game</li>
-    <p>My Skill</p>
-    <ul>
-        <li>Java</li>
-    </ul>
+    <h1>Worshop #HTML - FROM</h1>
+    <form>
+        <label for="fname">First name:</label><br>
+        <input type="text" id="fname" name="fname"><br>
+        <label for="lname">Last name:</label><br>
+        <input type="text" id="lname" name="lname">
+    </form>
 </body>
 </html>
