@@ -2,48 +2,144 @@
 <html lang="en">
 <head>
     <title> Worshop #HTML - FROM</title>
-    <link rel= "stylesheet" href="[http://127.0.0.1:8000]">
+    <link rel="stylesheet" href="{{ asset('asset/mystyle.css') }}">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
 <body>
-    <h1>Worshop #HTML - FROM</h1>
+
+    <h1>Workshop #HTML - FORM</h1>
+
     <form>
-        <label for="fname">First name  </label>
-        <input type="text" id="fname" name="fname"><br>
-        <label for="lname">Last name   </label>
-        <input type="text" id="lname" name="lname"><br>
-        <label for="fname">วัน/เดือน/ปีเกิด  </label><
-        <input type="date" id="date" name="date"><br>
-        <label for="fname">อายุ</label>
-        <input type="text" id="fname" name="fname"><br>
-        <label for="gender">เพศ  </label>
-        <input type="radio"id="ชาย" name="fav_language" value="ชาย">
-        <label for="ชาย">ชาย</label>
-        <input type="radio"id="หญิง" name="fav_language" value="หญิง">
-        <label for="หญิง">หญิง</label><br>
-        <label for="myfile">รูป</label>
-        <input type="file" id="myfile" name="myfile"><br>
-        <label for="address">ที่อยู่</label>
-        <textarea rows="6" cols="40"></textarea><br>
-        <label for="fav">สีที่ชอบ</label>
-        <select id="fav" name="fav">
-            <option value="red">สีเเดง</option>
-            <option value="blue">สีน้ำเงิน</option>
-            <option value="green">สีเขียว</option>
-            <option value="yellow">สีเหลือง</option>
-        </select><br>
-        <label for="song">เเนวเพลงที่ชอบ </label>
-        <input type="radio"id="เพื่อชีวิต" name="fav_language" value="เพื่อชีวิต">
-        <label for="เพื่อชีวิต">เพื่อชีวิต</label>
-        <input type="radio"id="ลูกทุ่ง" name="fav_language" value="ลูกทุ่ง">
-        <label for="ลูกทุ่ง">ลูกทุ่ง</label>
-        <input type="radio"id="อื่นๆ" name="fav_language" value="อื่นๆ">
-        <label for="อื่นๆ">อื่นๆ</label><br>
-        <input type="checkbox" id="ยินยอม" name="ยินยอม" value="ยินยอม">
-        <label for="vehicle1">ยินยอมให้เก็บข้อมูล</label><br>
-        <input type="reset" value="Reset">
-        <input type="submit" value="Submit"><br>
+
+        <table>
+            <tr>
+                <td>ชื่อ</td>
+                <td>
+                    <input type="text" name="firstname">
+                </td>
+            </tr>
+
+            <tr>
+                <td>สกุล</td>
+                <td>
+                    <input type="text" name="lastname">
+                </td>
+            </tr>
+
+            <tr>
+                <td>วัน/เดือน/ปีเกิด</td>
+                <td>
+                    <input type="date" name="birthday">
+                </td>
+            </tr>
+
+            <tr>
+                <td>อายุ</td>
+                <td>
+                    <input type="number" name="age">
+                </td>
+            </tr>
+
+            <tr>
+                <td>เพศ</td>
+                <td>
+                    <input type="radio" name="gender" value="ชาย">ชาย
+                    <input type="radio" name="gender" value="หญิง">หญิง
+                </td>
+            </tr>
+
+            <tr>
+                <td>รูป</td>
+                <td>
+                    <input type="file" name="picture">
+                </td>
+            </tr>
+
+            <tr>
+                <td>ที่อยู่</td>
+                <td>
+                    <textarea name="address"></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td>สีที่ชอบ</td>
+                <td>
+                    <select name="color">
+                        <option value="สีแดง">สีแดง</option>
+                        <option value="สีเขียว">สีเขียว</option>
+                        <option value="สีน้ำเงิน">สีน้ำเงิน</option>
+                        <option value="สีดำ">สีดำ</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>แนวเพลงที่ชอบ</td>
+                <td>
+                    <input type="radio" name="music" value="เพื่อชีวิต">เพื่อชีวิต
+                    <input type="radio" name="music" value="ลูกทุ่ง">ลูกทุ่ง
+                    <input type="radio" name="music" value="อื่นๆ">อื่นๆ
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2">
+                    <input type="checkbox" name="confirm" value="yes">
+                    ยินยอมให้เก็บข้อมูล
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>
+                    <br><br>
+                    <input type="reset" value="Reset">
+                    <input type="submit" value="Submit"
+                           style="margin-left: 110px;">
+                </td>
+            </tr>
+    <style>
+    body {
+        font-family: Arial, sans-serif;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        min-height: 100vh;
+        margin: 0;
+    }
+
+    h1 {
+        text-align: center;
+    }
+
+    table {
+        border-spacing: 10px;
+    }
+
+    td:first-child {
+        width: 105px;
+    }
+
+    input[type="text"],
+    input[type="number"] {
+        width: 160px;
+    }
+
+    textarea {
+        width: 195px;
+        height: 120px;
+    }
+</style>
+
+        </table>
+
+    </form>
+
 </body>
 </html>
